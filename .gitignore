@@ -1,0 +1,23 @@
+# Variables de entorno (contiene la API key, NUNCA se sube)
+.env
+ 
+# Base de datos vectorial (se regenera al cargar documentos, no debe versionarse)
+chroma_data/
+ 
+# PDFs de prueba subidos (opcional: descomenta si no quieres versionarlos)
+# *.pdf
+ 
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+testenv*/
+ 
+# Entornos y editores
+.vscode/
+.idea/
+ 
+# Docker
+*.log
